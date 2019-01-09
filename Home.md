@@ -1,1 +1,1 @@
-Welcome to the Azure-Associate-Study-Guide wiki!
+Welcome to the Azure-Associate-Study-Guide!
